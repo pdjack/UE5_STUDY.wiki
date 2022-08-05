@@ -9,11 +9,15 @@
 ```
 
 ## UI 권한
- - EditDefaultsOnly : 인스턴스가 공통으로 가져야 할 값의 편집이 가능하도록 설정합니다.
- - EditInstanceOnly : 인스턴스 별로 다르게 있어야 할 값의 편집이 가능하도록 설정합니다.
- - EditAnywhere : 범용적으로 변경되는 값의 편집이 가능하도록 설정합니다.
+ - EditDefaultsOnly : 이 프로퍼티는 프로퍼티 창에서 편집할 수 있지만, 아키타입 상에서만 가능합니다. 이 지정자는 어떤 "Visible" 지정자와도 호환되지 않습니다.
+ - EditInstanceOnly : 이 프로퍼티는 프로퍼티 창에서 편집할 수 있지만, 아키타입이 아닌 인스턴스 상에서만 가능합니다. 이 지정자는 어떤 "Visible" 지정자와도 호환되지 않습니다
+ - EditAnywhere : 이 프로퍼티는 아키타입이나 인스턴스 양쪽의 프로퍼티 창에서 편집할 수 있습니다. 이 지정자는 어떤 "Visible" 지정자와도 호환되지 않습니다.
  - VisibleDefaultsOnly : 설계화면에서만 보여질 값을 설정합니다.
  - VisibleInstanceOnly : 인스턴스에서만 보여질 값을 설정합니다.
- - VisibleAnywhere : 객체 레퍼런스 및 모든 화면에서 보여질 값을 설정합니다.ex) UPROPERTY(BlueprintReadOnly, VisibleAnywhere)UPROPERTY(BlueprintReadOnly, EditInstanceOnly)
-
-출처: https://www.devoops.kr/4 [데브웁스:티스토리]
+ - VisibleAnywhere : 이 프로퍼티는 모든 프로퍼티 창에 보이지만 편집할 수 없음을 나타냅니다. 이 지정자는 "Edit" 지정자와 호환되지 않습니다.
+```
+ex) 
+UPROPERTY(BlueprintReadOnly, VisibleAnywhere)
+UPROPERTY(BlueprintReadOnly, EditInstanceOnly)
+```
+출처: https://docs.unrealengine.com/4.26/ko/ProgrammingAndScripting/GameplayArchitecture/Properties/
