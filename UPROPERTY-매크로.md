@@ -1,9 +1,10 @@
 # 멤버 변수의 권한
 
  ## 접근 권한
- - BlueprintReadWrite :  블루프린트 로직에서 해당 멤버 변수에 읽기쓰기를 할 수 있는지 설정합니다.
- - BlueprintReadOnly : 블루프린트 로직에서 해당 멤버 변수에 읽기를 할 수 있는지 설정합니다.
-   -ex) UPROPERTY(BlueprintReadWrite)UPROPERTY(BlueprintReadOnly)
+ - BlueprintReadWrite :  이 프로퍼티는 블루프린트에서 읽거나 쓸 수 있습니다. BlueprintReadOnly 지정자와 호환되지 않습니다.
+ - BlueprintReadOnly : 이 프로퍼티는 블루프린트에서 읽을 수는 있지만 변경은 안됩니다. BlueprintReadWrite 지정자와 호환되지 않습니다.
+   -ex) UPROPERTY(BlueprintReadWrite)
+        UPROPERTY(BlueprintReadOnly)
 
 ## UI 권한
  - EditDefaultsOnly : 인스턴스가 공통으로 가져야 할 값의 편집이 가능하도록 설정합니다.
