@@ -1,5 +1,6 @@
 - Actor 상속받아서  C++ Class (TriggerPad)를 만들고
 - UBoxComponent 생성
+
 TriggerPad.h
 ```
 public:
