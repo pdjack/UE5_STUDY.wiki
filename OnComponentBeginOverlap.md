@@ -1,6 +1,17 @@
-- Actor 클래스 (C++ )를 만들고
+- Actor 상속받아서  C++ Class (TriggerPad)를 만들고
 - UBoxComponent 생성
+TriggerPad.h
+```
+public:
+UPROPERTY(VisibleAnywhere)
+	UBoxComponent* TriggerPad;
+```
+TriggerPad.cpp 생성자
+```
+TriggerPad = CreateDefaultSubobject<UBoxComponent>(TEXT("TriggerPad"));
+```
 - C++ 클래스 기반 Blueprint 클래스를 만들어서 StaticMesh 설정
+
 - Generate Overlap 체크
 ![image](https://user-images.githubusercontent.com/29656900/183886347-c5482e60-b63a-4be2-934f-9ffac39ccfd7.png)
 
