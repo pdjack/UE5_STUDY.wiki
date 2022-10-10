@@ -10,4 +10,6 @@ https://www.youtube.com/watch?v=JNNizdQ4JvY
 https://www.youtube.com/watch?v=7HbXwRWKdMY
 
 ## Cube Grid Tool
+https://youtu.be/heg8kGSMnZg
+
 https://www.youtube.com/watch?v=cQjZMQXsQLQ
